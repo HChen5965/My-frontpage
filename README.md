@@ -8,4 +8,7 @@ https://github.com/HChen5965/HATA
 <img width="2142" height="1330" alt="ae2a815c-612a-449e-8da3-aa3d3a40d7f7" src="https://github.com/user-attachments/assets/d4352e9d-bc2a-4551-a5b5-6755fc4c21db" />
 
 https://github.com/HChen5965/Cov-agents
-https://github.com/HChen5965/CSTrainer （scientific research assistance）
+
+
+**scientific research assistance**
+https://github.com/HChen5965/CSTrainer 
