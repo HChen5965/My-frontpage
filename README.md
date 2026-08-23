@@ -1,1 +1,10 @@
 See Overview.md
+O G roadmap CHN My road to AI tranformation # My technical map with publication list
+#Links for each specific technical related to my research
+
+https://github.com/HChen5965/HATA
+<img width="2207" height="992" alt="e68650a6-a1a2-426c-b011-7a64c175e806" src="https://github.com/user-attachments/assets/6e715b28-1838-4b79-aa2d-2734cd2c5e05" />
+<img width="2142" height="1330" alt="ae2a815c-612a-449e-8da3-aa3d3a40d7f7" src="https://github.com/user-attachments/assets/d4352e9d-bc2a-4551-a5b5-6755fc4c21db" />
+
+https://github.com/HChen5965/Cov-agents
+https://github.com/HChen5965/CSTrainer （scientific research assistance）
