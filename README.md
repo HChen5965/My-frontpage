@@ -18,3 +18,6 @@ https://github.com/HChen5965/CSTrainer
 
 With further details remain confidential at the moment, skill specification document shared, which could allow engineer and colleagues to realise the system by skill guided AIGC.
 <img width="1893" height="894" alt="2a73e14c-e5c3-4366-b673-acddd3bc0ee3" src="https://github.com/user-attachments/assets/891c2235-8ede-4da8-a6af-641250373047" />
+
+
+https://github.com/HChen5965/Agileworkflow-APOGCE-26
